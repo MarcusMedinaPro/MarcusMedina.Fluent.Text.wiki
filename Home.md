@@ -25,8 +25,8 @@ dotnet add package MarcusMedina.Fluent.Text
 ## Quick Example
 
 ```csharp
-using MarcusMedina.Fluent.Text.Casing;
-using MarcusMedina.Fluent.Text.Extraction;
+using MarcusMedina.Fluent.Text.Core.Extensions.Casing;
+using MarcusMedina.Fluent.Text.Core.Extensions.Extraction;
 
 "hello world".ToPascalCase();           // "HelloWorld"
 "Contact: user@example.com".ExtractEmails(); // ["user@example.com"]

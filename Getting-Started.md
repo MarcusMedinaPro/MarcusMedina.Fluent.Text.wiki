@@ -13,17 +13,17 @@ Requires .NET 10+
 Each feature lives in its own sub-namespace. Import only what you need:
 
 ```csharp
-using MarcusMedina.Fluent.Text.Casing;     // case conversion
-using MarcusMedina.Fluent.Text.Pattern;    // IsLike, In, Between
-using MarcusMedina.Fluent.Text.Extraction; // ExtractEmails, Left, Right
+using MarcusMedina.Fluent.Text.Core.Extensions.Casing;     // case conversion
+using MarcusMedina.Fluent.Text.Core.Extensions.Pattern;    // IsLike, In, Between
+using MarcusMedina.Fluent.Text.Core.Extensions.Extraction; // ExtractEmails, Left, Right
 ```
 
 ## First example
 
 ```csharp
-using MarcusMedina.Fluent.Text.Casing;
-using MarcusMedina.Fluent.Text.Validation;
-using MarcusMedina.Fluent.Text.Extraction;
+using MarcusMedina.Fluent.Text.Core.Extensions.Casing;
+using MarcusMedina.Fluent.Text.Core.Extensions.Validation;
+using MarcusMedina.Fluent.Text.Core.Extensions.Extraction;
 
 string name = "marcus medina";
 
