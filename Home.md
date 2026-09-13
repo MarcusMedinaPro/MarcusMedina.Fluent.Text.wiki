@@ -18,9 +18,11 @@ dotnet add package MarcusMedina.Fluent.Text
 - **Professional?** Semantic namespaces mean you import only what you need (`Casing`, `Extraction`, ...) instead of polluting IntelliSense with 200+ LINQ-style methods — a clean, focused string toolkit for document generation, data cleanup, and text processing.
 
 ## Pages
-- [[Getting Started]]
-- [[API Reference]]
-- [[Namespaces]]
+
+- [Getting Started](Getting-Started) — install and a first example
+- [API Overview](API-Overview) — the full extension method surface
+- [Advanced Usage](Advanced-Usage) — CSV/JSON round-tripping, word-set comparison, the builder
+- [Namespaces](Namespaces) — what lives in each sub-namespace
 
 ## Quick Example
 
